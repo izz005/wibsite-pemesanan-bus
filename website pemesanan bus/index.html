@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APR TRANS | Anggana Putra Rahayu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <span>APR</span> TRANS
+    </div>
+
+    <nav id="navMenu">
+        <a href="#home">Beranda</a>
+        <a href="#armada">Armada</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+    <button class="menu" onclick="toggleMenu()">☰</button>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="subtitle">ANGGANA PUTRA RAHAYU</p>
+
+        <h1>
+            PERJALANAN NYAMAN
+            <span>BERSAMA APR TRANS</span>
+        </h1>
+
+        <p>
+            Sewa bus pariwisata untuk wisata, study tour,
+            gathering, ziarah, dan perjalanan rombongan.
+        </p>
+
+        <div class="buttons">
+            <a href="#armada" class="btn utama">Lihat Armada</a>
+
+            <a href="#" class="btn whatsapp"
+               onclick="pesanUmum()">
+                Pesan via WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<section id="armada" class="section">
+    <div class="judul">
+        <p>ARMADA KAMI</p>
+        <h2>Jetbus 5 Merah</h2>
+        <span>
+            Armada dengan desain modern dari Karoseri Adi Putro.
+        </span>
+    </div>
+
+    <div class="armada-container">
+
+        <div class="card">
+            <img src="https://www.saturental.com/media/uploads/2025/05/saturental-foto-big-bus-pariwisata-agra-icon-jetbus-5-terbaru-50s-59-seats-c.jpg">
+
+            <div class="card-content">
+                <small>JETBUS 5</small>
+                <h3>APR TRANS Red</h3>
+                <p>
+                    Bus pariwisata dengan tampilan merah
+                    yang modern dan elegan.
+                </p>
+
+                <button onclick="pesanBus('Jetbus 5 APR TRANS Red')">
+                    Pesan Sekarang
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://img.inews.co.id/media/600/files/inews_new/2023/11/26/PO_Agra_Mas__7_.jpg">
+
+            <div class="card-content">
+                <small>ADI PUTRO</small>
+                <h3>Jetbus 5 Premium</h3>
+                <p>
+                    Armada nyaman untuk perjalanan
+                    bersama keluarga dan rombongan.
+                </p>
+
+                <button onclick="pesanBus('Jetbus 5 Premium')">
+                    Pesan Sekarang
+                </button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://cms.disway.id/uploads/36ad4a02572bb42ee034ab6c227aba1e.jpg">
+
+            <div class="card-content">
+                <small>JETBUS 5 MHD</small>
+                <h3>Red Touring</h3>
+                <p>
+                    Cocok untuk wisata, study tour,
+                    gathering, dan ziarah.
+                </p>
+
+                <button onclick="pesanBus('Jetbus 5 MHD Red Touring')">
+                    Pesan Sekarang
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section id="layanan" class="section layanan">
+    <div class="judul">
+        <p>LAYANAN</p>
+        <h2>Kenapa Memilih APR TRANS?</h2>
+    </div>
+
+    <div class="layanan-container">
+
+        <div class="layanan-card">
+            <div class="icon">🚌</div>
+            <h3>Bus Pariwisata</h3>
+            <p>
+                Melayani perjalanan wisata dan rombongan.
+            </p>
+        </div>
+
+        <div class="layanan-card">
+            <div class="icon">🛡️</div>
+            <h3>Nyaman & Aman</h3>
+            <p>
+                Mengutamakan kenyamanan selama perjalanan.
+            </p>
+        </div>
+
+        <div class="layanan-card">
+            <div class="icon">📅</div>
+            <h3>Booking Mudah</h3>
+            <p>
+                Pemesanan dapat dilakukan melalui WhatsApp.
+            </p>
+        </div>
+
+        <div class="layanan-card">
+            <div class="icon">📍</div>
+            <h3>Perjalanan Fleksibel</h3>
+            <p>
+                Sesuaikan perjalanan dengan kebutuhan Anda.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="tentang" class="tentang">
+    <div class="tentang-text">
+        <p class="subtitle">TENTANG KAMI</p>
+
+        <h2>Anggana Putra Rahayu</h2>
+
+        <p>
+            <b>APR TRANS</b> adalah layanan bus pariwisata
+            yang hadir untuk memberikan pengalaman perjalanan
+            yang nyaman, aman, dan menyenangkan.
+        </p>
+
+        <p>
+            Kami melayani berbagai kebutuhan perjalanan
+            seperti wisata, study tour, gathering, ziarah,
+            dan perjalanan rombongan.
+        </p>
+    </div>
+
+    <div class="logo-box">
+        <h2>APR</h2>
+        <h3>TRANS</h3>
+        <p>ANGGANA PUTRA RAHAYU</p>
+    </div>
+</section>
+
+<section id="kontak" class="kontak">
+    <h2>Siap Berangkat Bersama APR TRANS?</h2>
+
+    <p>
+        Hubungi kami melalui WhatsApp untuk informasi
+        harga, jadwal, rute, dan pemesanan.
+    </p>
+
+    <button onclick="pesanUmum()">
+        💬 Chat WhatsApp
+    </button>
+</section>
+
+<footer>
+    <div class="logo">
+        <span>APR</span> TRANS
+    </div>
+
+    <p>
+        © 2026 APR TRANS - Anggana Putra Rahayu
+    </p>
+</footer>
+
+<a href="#" class="wa-floating" onclick="pesanUmum()">
+    WA
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
